@@ -1,0 +1,439 @@
+[
+  {
+    "id": 1,
+    "name": "จุฬาลงกรณ์มหาวิทยาลัย",
+    "name_en": "Chulalongkorn University",
+    "short_name": "CU",
+    "website": "https://www.chula.ac.th",
+    "faculties": [
+      {
+        "id": 101,
+        "name": "คณะวิศวกรรมศาสตร์",
+        "name_en": "Faculty of Engineering",
+        "programs": [
+          { "id": 10101, "name": "วิศวกรรมคอมพิวเตอร์", "name_en": "Computer Engineering" },
+          { "id": 10102, "name": "วิศวกรรมไฟฟ้า", "name_en": "Electrical Engineering" },
+          { "id": 10103, "name": "วิศวกรรมโยธา", "name_en": "Civil Engineering" },
+          { "id": 10104, "name": "วิศวกรรมเคมี", "name_en": "Chemical Engineering" },
+          { "id": 10105, "name": "วิศวกรรมเครื่องกล", "name_en": "Mechanical Engineering" }
+        ]
+      },
+      {
+        "id": 102,
+        "name": "คณะวิทยาศาสตร์",
+        "name_en": "Faculty of Science",
+        "programs": [
+          { "id": 10201, "name": "คณิตศาสตร์", "name_en": "Mathematics" },
+          { "id": 10202, "name": "ฟิสิกส์", "name_en": "Physics" },
+          { "id": 10203, "name": "เคมี", "name_en": "Chemistry" },
+          { "id": 10204, "name": "ชีววิทยา", "name_en": "Biology" },
+          { "id": 10205, "name": "วิทยาการคอมพิวเตอร์", "name_en": "Computer Science" }
+        ]
+      },
+      {
+        "id": 103,
+        "name": "คณะแพทยศาสตร์",
+        "name_en": "Faculty of Medicine",
+        "programs": [
+          { "id": 10301, "name": "แพทยศาสตร์", "name_en": "Medicine" }
+        ]
+      },
+      {
+        "id": 104,
+        "name": "คณะนิติศาสตร์",
+        "name_en": "Faculty of Law",
+        "programs": [
+          { "id": 10401, "name": "นิติศาสตร์", "name_en": "Law" }
+        ]
+      },
+      {
+        "id": 105,
+        "name": "คณะรัฐศาสตร์",
+        "name_en": "Faculty of Political Science",
+        "programs": [
+          { "id": 10501, "name": "รัฐศาสตร์", "name_en": "Political Science" },
+          { "id": 10502, "name": "ความสัมพันธ์ระหว่างประเทศ", "name_en": "International Relations" },
+          { "id": 10503, "name": "รัฐประศาสนศาสตร์", "name_en": "Public Administration" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "มหาวิทยาลัยมหิดล",
+    "name_en": "Mahidol University",
+    "short_name": "MU",
+    "website": "https://www.mahidol.ac.th",
+    "faculties": [
+      {
+        "id": 201,
+        "name": "คณะแพทยศาสตร์ศิริราชพยาบาล",
+        "name_en": "Faculty of Medicine Siriraj Hospital",
+        "programs": [
+          { "id": 20101, "name": "แพทยศาสตร์", "name_en": "Medicine" }
+        ]
+      },
+      {
+        "id": 202,
+        "name": "คณะวิทยาศาสตร์",
+        "name_en": "Faculty of Science",
+        "programs": [
+          { "id": 20201, "name": "ชีวเคมี", "name_en": "Biochemistry" },
+          { "id": 20202, "name": "เทคโนโลยีชีวภาพ", "name_en": "Biotechnology" },
+          { "id": 20203, "name": "คณิตศาสตร์", "name_en": "Mathematics" },
+          { "id": 20204, "name": "ฟิสิกส์", "name_en": "Physics" }
+        ]
+      },
+      {
+        "id": 203,
+        "name": "คณะเภสัชศาสตร์",
+        "name_en": "Faculty of Pharmacy",
+        "programs": [
+          { "id": 20301, "name": "เภสัชศาสตร์", "name_en": "Pharmacy" }
+        ]
+      },
+      {
+        "id": 204,
+        "name": "คณะวิศวกรรมศาสตร์และเทคโนโลยีสารสนเทศ",
+        "name_en": "Faculty of Engineering and Information Technology",
+        "programs": [
+          { "id": 20401, "name": "วิศวกรรมคอมพิวเตอร์", "name_en": "Computer Engineering" },
+          { "id": 20402, "name": "วิศวกรรมชีวการแพทย์", "name_en": "Biomedical Engineering" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "มหาวิทยาลัยธรรมศาสตร์",
+    "name_en": "Thammasat University",
+    "short_name": "TU",
+    "website": "https://www.tu.ac.th",
+    "faculties": [
+      {
+        "id": 301,
+        "name": "คณะนิติศาสตร์",
+        "name_en": "Faculty of Law",
+        "programs": [
+          { "id": 30101, "name": "นิติศาสตร์", "name_en": "Law" }
+        ]
+      },
+      {
+        "id": 302,
+        "name": "คณะพาณิชยศาสตร์และการบัญชี",
+        "name_en": "Faculty of Commerce and Accountancy",
+        "programs": [
+          { "id": 30201, "name": "การบัญชี", "name_en": "Accounting" },
+          { "id": 30202, "name": "บริหารธุรกิจ", "name_en": "Business Administration" },
+          { "id": 30203, "name": "การตลาด", "name_en": "Marketing" }
+        ]
+      },
+      {
+        "id": 303,
+        "name": "คณะวิศวกรรมศาสตร์",
+        "name_en": "Faculty of Engineering",
+        "programs": [
+          { "id": 30301, "name": "วิศวกรรมคอมพิวเตอร์", "name_en": "Computer Engineering" },
+          { "id": 30302, "name": "วิศวกรรมไฟฟ้าและอิเล็กทรอนิกส์", "name_en": "Electrical and Electronics Engineering" },
+          { "id": 30303, "name": "วิศวกรรมโยธา", "name_en": "Civil Engineering" }
+        ]
+      },
+      {
+        "id": 304,
+        "name": "คณะรัฐศาสตร์",
+        "name_en": "Faculty of Political Science",
+        "programs": [
+          { "id": 30401, "name": "รัฐศาสตร์", "name_en": "Political Science" },
+          { "id": 30402, "name": "รัฐประศาสนศาสตร์", "name_en": "Public Administration" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "มหาวิทยาลัยเกษตรศาสตร์",
+    "name_en": "Kasetsart University",
+    "short_name": "KU",
+    "website": "https://www.ku.ac.th",
+    "faculties": [
+      {
+        "id": 401,
+        "name": "คณะเกษตร",
+        "name_en": "Faculty of Agriculture",
+        "programs": [
+          { "id": 40101, "name": "เกษตรศาสตร์", "name_en": "Agriculture" },
+          { "id": 40102, "name": "พืชสวน", "name_en": "Horticulture" },
+          { "id": 40103, "name": "ปฐพีวิทยา", "name_en": "Soil Science" }
+        ]
+      },
+      {
+        "id": 402,
+        "name": "คณะวิศวกรรมศาสตร์",
+        "name_en": "Faculty of Engineering",
+        "programs": [
+          { "id": 40201, "name": "วิศวกรรมคอมพิวเตอร์", "name_en": "Computer Engineering" },
+          { "id": 40202, "name": "วิศวกรรมเครื่องกล", "name_en": "Mechanical Engineering" },
+          { "id": 40203, "name": "วิศวกรรมไฟฟ้า", "name_en": "Electrical Engineering" }
+        ]
+      },
+      {
+        "id": 403,
+        "name": "คณะวิทยาศาสตร์",
+        "name_en": "Faculty of Science",
+        "programs": [
+          { "id": 40301, "name": "วิทยาการคอมพิวเตอร์", "name_en": "Computer Science" },
+          { "id": 40302, "name": "สถิติ", "name_en": "Statistics" },
+          { "id": 40303, "name": "คณิตศาสตร์", "name_en": "Mathematics" }
+        ]
+      },
+      {
+        "id": 404,
+        "name": "คณะประมง",
+        "name_en": "Faculty of Fisheries",
+        "programs": [
+          { "id": 40401, "name": "วิทยาศาสตร์ทางทะเล", "name_en": "Marine Science" },
+          { "id": 40402, "name": "การจัดการประมง", "name_en": "Fisheries Management" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "มหาวิทยาลัยขอนแก่น",
+    "name_en": "Khon Kaen University",
+    "short_name": "KKU",
+    "website": "https://www.kku.ac.th",
+    "faculties": [
+      {
+        "id": 501,
+        "name": "คณะแพทยศาสตร์",
+        "name_en": "Faculty of Medicine",
+        "programs": [
+          { "id": 50101, "name": "แพทยศาสตร์", "name_en": "Medicine" }
+        ]
+      },
+      {
+        "id": 502,
+        "name": "คณะวิศวกรรมศาสตร์",
+        "name_en": "Faculty of Engineering",
+        "programs": [
+          { "id": 50201, "name": "วิศวกรรมคอมพิวเตอร์", "name_en": "Computer Engineering" },
+          { "id": 50202, "name": "วิศวกรรมไฟฟ้า", "name_en": "Electrical Engineering" },
+          { "id": 50203, "name": "วิศวกรรมโยธา", "name_en": "Civil Engineering" }
+        ]
+      },
+      {
+        "id": 503,
+        "name": "คณะวิทยาศาสตร์",
+        "name_en": "Faculty of Science",
+        "programs": [
+          { "id": 50301, "name": "วิทยาการคอมพิวเตอร์", "name_en": "Computer Science" },
+          { "id": 50302, "name": "คณิตศาสตร์", "name_en": "Mathematics" }
+        ]
+      },
+      {
+        "id": 504,
+        "name": "คณะบริหารธุรกิจและการบัญชี",
+        "name_en": "Faculty of Business Administration and Accountancy",
+        "programs": [
+          { "id": 50401, "name": "การบัญชี", "name_en": "Accounting" },
+          { "id": 50402, "name": "บริหารธุรกิจ", "name_en": "Business Administration" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "มหาวิทยาลัยเชียงใหม่",
+    "name_en": "Chiang Mai University",
+    "short_name": "CMU",
+    "website": "https://www.cmu.ac.th",
+    "faculties": [
+      {
+        "id": 601,
+        "name": "คณะวิศวกรรมศาสตร์",
+        "name_en": "Faculty of Engineering",
+        "programs": [
+          { "id": 60101, "name": "วิศวกรรมคอมพิวเตอร์", "name_en": "Computer Engineering" },
+          { "id": 60102, "name": "วิศวกรรมไฟฟ้า", "name_en": "Electrical Engineering" },
+          { "id": 60103, "name": "วิศวกรรมสิ่งแวดล้อม", "name_en": "Environmental Engineering" }
+        ]
+      },
+      {
+        "id": 602,
+        "name": "คณะแพทยศาสตร์",
+        "name_en": "Faculty of Medicine",
+        "programs": [
+          { "id": 60201, "name": "แพทยศาสตร์", "name_en": "Medicine" }
+        ]
+      },
+      {
+        "id": 603,
+        "name": "คณะวิทยาศาสตร์",
+        "name_en": "Faculty of Science",
+        "programs": [
+          { "id": 60301, "name": "วิทยาการคอมพิวเตอร์", "name_en": "Computer Science" },
+          { "id": 60302, "name": "เคมี", "name_en": "Chemistry" },
+          { "id": 60303, "name": "ชีววิทยา", "name_en": "Biology" }
+        ]
+      },
+      {
+        "id": 604,
+        "name": "คณะบริหารธุรกิจ",
+        "name_en": "Faculty of Business Administration",
+        "programs": [
+          { "id": 60401, "name": "การบัญชี", "name_en": "Accounting" },
+          { "id": 60402, "name": "การเงิน", "name_en": "Finance" },
+          { "id": 60403, "name": "การตลาด", "name_en": "Marketing" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "มหาวิทยาลัยสงขลานครินทร์",
+    "name_en": "Prince of Songkla University",
+    "short_name": "PSU",
+    "website": "https://www.psu.ac.th",
+    "faculties": [
+      {
+        "id": 701,
+        "name": "คณะวิศวกรรมศาสตร์",
+        "name_en": "Faculty of Engineering",
+        "programs": [
+          { "id": 70101, "name": "วิศวกรรมคอมพิวเตอร์", "name_en": "Computer Engineering" },
+          { "id": 70102, "name": "วิศวกรรมไฟฟ้า", "name_en": "Electrical Engineering" }
+        ]
+      },
+      {
+        "id": 702,
+        "name": "คณะแพทยศาสตร์",
+        "name_en": "Faculty of Medicine",
+        "programs": [
+          { "id": 70201, "name": "แพทยศาสตร์", "name_en": "Medicine" }
+        ]
+      },
+      {
+        "id": 703,
+        "name": "คณะวิทยาศาสตร์",
+        "name_en": "Faculty of Science",
+        "programs": [
+          { "id": 70301, "name": "วิทยาการคอมพิวเตอร์", "name_en": "Computer Science" },
+          { "id": 70302, "name": "คณิตศาสตร์และสถิติ", "name_en": "Mathematics and Statistics" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง",
+    "name_en": "King Mongkut's Institute of Technology Ladkrabang",
+    "short_name": "KMITL",
+    "website": "https://www.kmitl.ac.th",
+    "faculties": [
+      {
+        "id": 801,
+        "name": "คณะวิศวกรรมศาสตร์",
+        "name_en": "Faculty of Engineering",
+        "programs": [
+          { "id": 80101, "name": "วิศวกรรมคอมพิวเตอร์", "name_en": "Computer Engineering" },
+          { "id": 80102, "name": "วิศวกรรมไฟฟ้า", "name_en": "Electrical Engineering" },
+          { "id": 80103, "name": "วิศวกรรมโทรคมนาคม", "name_en": "Telecommunication Engineering" }
+        ]
+      },
+      {
+        "id": 802,
+        "name": "คณะวิทยาศาสตร์",
+        "name_en": "Faculty of Science",
+        "programs": [
+          { "id": 80201, "name": "วิทยาการคอมพิวเตอร์", "name_en": "Computer Science" },
+          { "id": 80202, "name": "เทคโนโลยีสารสนเทศ", "name_en": "Information Technology" }
+        ]
+      },
+      {
+        "id": 803,
+        "name": "คณะสถาปัตยกรรมศาสตร์",
+        "name_en": "Faculty of Architecture",
+        "programs": [
+          { "id": 80301, "name": "สถาปัตยกรรม", "name_en": "Architecture" },
+          { "id": 80302, "name": "การออกแบบภายใน", "name_en": "Interior Design" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี",
+    "name_en": "King Mongkut's University of Technology Thonburi",
+    "short_name": "KMUTT",
+    "website": "https://www.kmutt.ac.th",
+    "faculties": [
+      {
+        "id": 901,
+        "name": "คณะวิศวกรรมศาสตร์",
+        "name_en": "Faculty of Engineering",
+        "programs": [
+          { "id": 90101, "name": "วิศวกรรมคอมพิวเตอร์", "name_en": "Computer Engineering" },
+          { "id": 90102, "name": "วิศวกรรมเครื่องกล", "name_en": "Mechanical Engineering" },
+          { "id": 90103, "name": "วิศวกรรมเคมี", "name_en": "Chemical Engineering" }
+        ]
+      },
+      {
+        "id": 902,
+        "name": "คณะวิทยาศาสตร์",
+        "name_en": "Faculty of Science",
+        "programs": [
+          { "id": 90201, "name": "วิทยาการคอมพิวเตอร์", "name_en": "Computer Science" },
+          { "id": 90202, "name": "คณิตศาสตร์", "name_en": "Mathematics" }
+        ]
+      },
+      {
+        "id": 903,
+        "name": "คณะเทคโนโลยีสารสนเทศ",
+        "name_en": "School of Information Technology",
+        "programs": [
+          { "id": 90301, "name": "เทคโนโลยีสารสนเทศ", "name_en": "Information Technology" },
+          { "id": 90302, "name": "ระบบสารสนเทศ", "name_en": "Information Systems" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "มหาวิทยาลัยศิลปากร",
+    "name_en": "Silpakorn University",
+    "short_name": "SU",
+    "website": "https://www.su.ac.th",
+    "faculties": [
+      {
+        "id": 1001,
+        "name": "คณะจิตรกรรม ประติมากรรมและภาพพิมพ์",
+        "name_en": "Faculty of Painting, Sculpture and Graphic Arts",
+        "programs": [
+          { "id": 100101, "name": "จิตรกรรม", "name_en": "Painting" },
+          { "id": 100102, "name": "ประติมากรรม", "name_en": "Sculpture" },
+          { "id": 100103, "name": "ภาพพิมพ์", "name_en": "Printmaking" }
+        ]
+      },
+      {
+        "id": 1002,
+        "name": "คณะสถาปัตยกรรมศาสตร์",
+        "name_en": "Faculty of Architecture",
+        "programs": [
+          { "id": 100201, "name": "สถาปัตยกรรม", "name_en": "Architecture" },
+          { "id": 100202, "name": "การออกแบบภายใน", "name_en": "Interior Architecture" }
+        ]
+      },
+      {
+        "id": 1003,
+        "name": "คณะวิทยาการจัดการ",
+        "name_en": "Faculty of Management Science",
+        "programs": [
+          { "id": 100301, "name": "การจัดการ", "name_en": "Management" },
+          { "id": 100302, "name": "การบัญชี", "name_en": "Accounting" },
+          { "id": 100303, "name": "การตลาด", "name_en": "Marketing" }
+        ]
+      }
+    ]
+  }
+]

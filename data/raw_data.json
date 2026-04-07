@@ -1,0 +1,392 @@
+[
+  {
+    "university_name": "จุฬาลงกรณ์มหาวิทยาลัย",
+    "university_name_en": "Chulalongkorn University ",
+    "short": "CU",
+    "url": "https://www.chula.ac.th",
+    "fac": [
+      {
+        "fac_name": "คณะวิศวกรรมศาสตร์ ",
+        "fac_name_en": "Faculty of Engineering",
+        "dept": [
+          "วิศวกรรมคอมพิวเตอร์",
+          "วิศวกรรมไฟฟ้า",
+          "วิศวกรรมโยธา",
+          "วิศวกรรมเคมี",
+          "วิศวกรรมเครื่องกล"
+        ]
+      },
+      {
+        "fac_name": "คณะวิทยาศาสตร์",
+        "fac_name_en": "Faculty of Science",
+        "dept": [
+          "คณิตศาสตร์",
+          "ฟิสิกส์",
+          "เคมี",
+          "ชีววิทยา",
+          "วิทยาการคอมพิวเตอร์"
+        ]
+      },
+      {
+        "fac_name": "คณะแพทยศาสตร์",
+        "fac_name_en": "Faculty of Medicine",
+        "dept": [
+          "แพทยศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะนิติศาสตร์",
+        "fac_name_en": "Faculty of Law",
+        "dept": [
+          "นิติศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะรัฐศาสตร์",
+        "fac_name_en": "Faculty of Political Science",
+        "dept": [
+          "รัฐศาสตร์",
+          "ความสัมพันธ์ระหว่างประเทศ",
+          "รัฐประศาสนศาสตร์"
+        ]
+      }
+    ]
+  },
+  {
+    "university_name": "มหาวิทยาลัยมหิดล",
+    "university_name_en": "Mahidol University",
+    "short": "MU",
+    "url": "https://www.mahidol.ac.th",
+    "fac": [
+      {
+        "fac_name": "คณะแพทยศาสตร์ศิริราชพยาบาล",
+        "fac_name_en": "Faculty of Medicine Siriraj Hospital",
+        "dept": [
+          "แพทยศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะวิทยาศาสตร์ ",
+        "fac_name_en": "Faculty of Science",
+        "dept": [
+          "ชีวเคมี",
+          "เทคโนโลยีชีวภาพ",
+          "คณิตศาสตร์",
+          "ฟิสิกส์"
+        ]
+      },
+      {
+        "fac_name": "คณะเภสัชศาสตร์",
+        "fac_name_en": "Faculty of Pharmacy",
+        "dept": [
+          "เภสัชศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะวิศวกรรมศาสตร์และเทคโนโลยีสารสนเทศ",
+        "fac_name_en": "Faculty of Engineering and Information Technology",
+        "dept": [
+          "วิศวกรรมคอมพิวเตอร์",
+          "วิศวกรรมชีวการแพทย์"
+        ]
+      }
+    ]
+  },
+  {
+    "university_name": "มหาวิทยาลัยธรรมศาสตร์",
+    "university_name_en": "Thammasat University",
+    "short": "TU",
+    "url": "https://www.tu.ac.th",
+    "fac": [
+      {
+        "fac_name": "คณะนิติศาสตร์",
+        "fac_name_en": "Faculty of Law",
+        "dept": [
+          "นิติศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะพาณิชยศาสตร์และการบัญชี",
+        "fac_name_en": "Faculty of Commerce and Accountancy",
+        "dept": [
+          "การบัญชี",
+          "บริหารธุรกิจ",
+          "การตลาด"
+        ]
+      },
+      {
+        "fac_name": "คณะวิศวกรรมศาสตร์",
+        "fac_name_en": "Faculty of Engineering",
+        "dept": [
+          "วิศวกรรมคอมพิวเตอร์",
+          "วิศวกรรมไฟฟ้าและอิเล็กทรอนิกส์",
+          "วิศวกรรมโยธา"
+        ]
+      },
+      {
+        "fac_name": "คณะรัฐศาสตร์",
+        "fac_name_en": "Faculty of Political Science",
+        "dept": [
+          "รัฐศาสตร์",
+          "รัฐประศาสนศาสตร์"
+        ]
+      }
+    ]
+  },
+  {
+    "university_name": "มหาวิทยาลัยเกษตรศาสตร์",
+    "university_name_en": "Kasetsart University",
+    "short": "KU",
+    "url": "https://www.ku.ac.th",
+    "fac": [
+      {
+        "fac_name": "คณะเกษตร",
+        "fac_name_en": "Faculty of Agriculture",
+        "dept": [
+          "เกษตรศาสตร์",
+          "พืชสวน",
+          "ปฐพีวิทยา"
+        ]
+      },
+      {
+        "fac_name": "คณะวิศวกรรมศาสตร์",
+        "fac_name_en": "Faculty of Engineering",
+        "dept": [
+          "วิศวกรรมคอมพิวเตอร์",
+          "วิศวกรรมเครื่องกล",
+          "วิศวกรรมไฟฟ้า"
+        ]
+      },
+      {
+        "fac_name": "คณะวิทยาศาสตร์",
+        "fac_name_en": "Faculty of Science",
+        "dept": [
+          "วิทยาการคอมพิวเตอร์",
+          "สถิติ",
+          "คณิตศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะประมง",
+        "fac_name_en": "Faculty of Fisheries",
+        "dept": [
+          "วิทยาศาสตร์ทางทะเล",
+          "การจัดการประมง"
+        ]
+      }
+    ]
+  },
+  {
+    "university_name": "มหาวิทยาลัยขอนแก่น",
+    "university_name_en": "Khon Kaen University",
+    "short": "KKU",
+    "url": "https://www.kku.ac.th",
+    "fac": [
+      {
+        "fac_name": "คณะแพทยศาสตร์",
+        "fac_name_en": "Faculty of Medicine",
+        "dept": [
+          "แพทยศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะวิศวกรรมศาสตร์",
+        "fac_name_en": "Faculty of Engineering",
+        "dept": [
+          "วิศวกรรมคอมพิวเตอร์",
+          "วิศวกรรมไฟฟ้า",
+          "วิศวกรรมโยธา"
+        ]
+      },
+      {
+        "fac_name": "คณะวิทยาศาสตร์",
+        "fac_name_en": "Faculty of Science",
+        "dept": [
+          "วิทยาการคอมพิวเตอร์",
+          "คณิตศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะบริหารธุรกิจและการบัญชี",
+        "fac_name_en": "Faculty of Business Administration and Accountancy",
+        "dept": [
+          "การบัญชี",
+          "บริหารธุรกิจ"
+        ]
+      }
+    ]
+  },
+  {
+    "university_name": "มหาวิทยาลัยเชียงใหม่",
+    "university_name_en": "Chiang Mai University",
+    "short": "CMU",
+    "url": "https://www.cmu.ac.th",
+    "fac": [
+      {
+        "fac_name": "คณะวิศวกรรมศาสตร์",
+        "fac_name_en": "Faculty of Engineering",
+        "dept": [
+          "วิศวกรรมคอมพิวเตอร์",
+          "วิศวกรรมไฟฟ้า",
+          "วิศวกรรมสิ่งแวดล้อม"
+        ]
+      },
+      {
+        "fac_name": "คณะแพทยศาสตร์",
+        "fac_name_en": "Faculty of Medicine",
+        "dept": [
+          "แพทยศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะวิทยาศาสตร์",
+        "fac_name_en": "Faculty of Science",
+        "dept": [
+          "วิทยาการคอมพิวเตอร์",
+          "เคมี",
+          "ชีววิทยา"
+        ]
+      },
+      {
+        "fac_name": "คณะบริหารธุรกิจ",
+        "fac_name_en": "Faculty of Business Administration",
+        "dept": [
+          "การบัญชี",
+          "การเงิน",
+          "การตลาด"
+        ]
+      }
+    ]
+  },
+  {
+    "university_name": "มหาวิทยาลัยสงขลานครินทร์",
+    "university_name_en": "Prince of Songkla University",
+    "short": "PSU",
+    "url": "https://www.psu.ac.th",
+    "fac": [
+      {
+        "fac_name": "คณะวิศวกรรมศาสตร์",
+        "fac_name_en": "Faculty of Engineering",
+        "dept": [
+          "วิศวกรรมคอมพิวเตอร์",
+          "วิศวกรรมไฟฟ้า"
+        ]
+      },
+      {
+        "fac_name": "คณะแพทยศาสตร์",
+        "fac_name_en": "Faculty of Medicine",
+        "dept": [
+          "แพทยศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะวิทยาศาสตร์",
+        "fac_name_en": "Faculty of Science",
+        "dept": [
+          "วิทยาการคอมพิวเตอร์",
+          "คณิตศาสตร์และสถิติ"
+        ]
+      }
+    ]
+  },
+  {
+    "university_name": "สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง",
+    "university_name_en": "King Mongkut's Institute of Technology Ladkrabang",
+    "short": "KMITL",
+    "url": "https://www.kmitl.ac.th",
+    "fac": [
+      {
+        "fac_name": "คณะวิศวกรรมศาสตร์",
+        "fac_name_en": "Faculty of Engineering",
+        "dept": [
+          "วิศวกรรมคอมพิวเตอร์",
+          "วิศวกรรมไฟฟ้า",
+          "วิศวกรรมโทรคมนาคม"
+        ]
+      },
+      {
+        "fac_name": "คณะวิทยาศาสตร์",
+        "fac_name_en": "Faculty of Science",
+        "dept": [
+          "วิทยาการคอมพิวเตอร์",
+          "เทคโนโลยีสารสนเทศ"
+        ]
+      },
+      {
+        "fac_name": "คณะสถาปัตยกรรมศาสตร์",
+        "fac_name_en": "Faculty of Architecture",
+        "dept": [
+          "สถาปัตยกรรม",
+          "การออกแบบภายใน"
+        ]
+      }
+    ]
+  },
+  {
+    "university_name": "มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี",
+    "university_name_en": "King Mongkut's University of Technology Thonburi",
+    "short": "KMUTT",
+    "url": "https://www.kmutt.ac.th",
+    "fac": [
+      {
+        "fac_name": "คณะวิศวกรรมศาสตร์",
+        "fac_name_en": "Faculty of Engineering",
+        "dept": [
+          "วิศวกรรมคอมพิวเตอร์",
+          "วิศวกรรมเครื่องกล",
+          "วิศวกรรมเคมี"
+        ]
+      },
+      {
+        "fac_name": "คณะวิทยาศาสตร์",
+        "fac_name_en": "Faculty of Science",
+        "dept": [
+          "วิทยาการคอมพิวเตอร์",
+          "คณิตศาสตร์"
+        ]
+      },
+      {
+        "fac_name": "คณะเทคโนโลยีสารสนเทศ",
+        "fac_name_en": "School of Information Technology",
+        "dept": [
+          "เทคโนโลยีสารสนเทศ",
+          "ระบบสารสนเทศ"
+        ]
+      }
+    ]
+  },
+  {
+    "university_name": "มหาวิทยาลัยศิลปากร",
+    "university_name_en": "Silpakorn University",
+    "short": "SU",
+    "url": "https://www.su.ac.th",
+    "fac": [
+      {
+        "fac_name": "คณะจิตรกรรม ประติมากรรมและภาพพิมพ์",
+        "fac_name_en": "Faculty of Painting, Sculpture and Graphic Arts",
+        "dept": [
+          "จิตรกรรม",
+          "ประติมากรรม",
+          "ภาพพิมพ์"
+        ]
+      },
+      {
+        "fac_name": "คณะสถาปัตยกรรมศาสตร์",
+        "fac_name_en": "Faculty of Architecture",
+        "dept": [
+          "สถาปัตยกรรม",
+          "การออกแบบภายใน"
+        ]
+      },
+      {
+        "fac_name": "คณะวิทยาการจัดการ",
+        "fac_name_en": "Faculty of Management Science",
+        "dept": [
+          "การจัดการ",
+          "การบัญชี",
+          "การตลาด"
+        ]
+      }
+    ]
+  }
+]
